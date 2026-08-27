@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guess The Number</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- animated background -->
+  <div class="aurora">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <main class="stage">
+    <section class="card" id="card">
+      <header class="head">
+        <h1 class="title" data-text="GUESS&nbsp;THE&nbsp;NUMBER">GUESS&nbsp;THE&nbsp;NUMBER</h1>
+        <p class="subtitle">Crack the secret digit (1&ndash;9). You get <b>3</b> shots.</p>
+      </header>
+
+      <div class="lives" id="lives" aria-label="chances remaining">
+        <span class="orb"></span>
+        <span class="orb"></span>
+        <span class="orb"></span>
+      </div>
+
+      <div class="readout" id="readout">
+        <div class="readout-icon" id="readoutIcon">?</div>
+        <div class="readout-text" id="readoutText">Pick a number to begin</div>
+      </div>
+
+      <div class="pad" id="pad">
+        <button class="key" data-n="1">1</button>
+        <button class="key" data-n="2">2</button>
+        <button class="key" data-n="3">3</button>
+        <button class="key" data-n="4">4</button>
+        <button class="key" data-n="5">5</button>
+        <button class="key" data-n="6">6</button>
+        <button class="key" data-n="7">7</button>
+        <button class="key" data-n="8">8</button>
+        <button class="key" data-n="9">9</button>
+      </div>
+
+      <div class="history-wrap">
+        <span class="history-label">Your guesses</span>
+        <div class="history" id="history"></div>
+      </div>
+
+      <footer class="foot">
+        <div class="streak">
+          <span class="streak-label">STREAK</span>
+          <span class="streak-value" id="streak">0</span>
+        </div>
+        <button class="restart" id="restart">PLAY AGAIN</button>
+        <div class="best">
+          <span class="streak-label">BEST</span>
+          <span class="streak-value" id="best">0</span>
+        </div>
+      </footer>
+    </section>
+
+    <p class="hint-line">Tip: use your keyboard &mdash; press <kbd>1</kbd>&ndash;<kbd>9</kbd> to guess, <kbd>Enter</kbd> to restart, <kbd>M</kbd> to mute.</p>
+  </main>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
